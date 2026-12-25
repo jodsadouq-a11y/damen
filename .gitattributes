@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.webp binary
+*.mp3 binary
+*.mp4 binary
+*.woff2 binary
+web/pdf19/** linguist-vendored

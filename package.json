@@ -1,0 +1,17 @@
+{
+  "name": "damen",
+  "version": "25.0.0",
+  "description": "ضامن: منصة تجريبية تجمع رواد الأعمال والمستثمرين في فلسطين والأردن والسعودية",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs",
+    "test": "node scripts/check.mjs",
+    "ci": "npm run build && npm run validate && npm test"
+  }
+}

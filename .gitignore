@@ -1,0 +1,29 @@
+# Build output
+dist/
+site.tar.gz
+
+# Per-deployment private config (copy from the *.example files)
+worker/owner.sha256
+.openai/hosting.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.key
+
+# Tooling
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins*

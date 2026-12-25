@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://damen-ventures-sa.vibrantpaint5.chatgpt.site/sitemap.xml
