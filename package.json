@@ -12,6 +12,7 @@
     "build": "bash scripts/build.sh",
     "validate": "node scripts/validate-artifact.mjs",
     "test": "node scripts/check.mjs",
+    "dev": "npm run build && node scripts/dev.mjs",
     "ci": "npm run build && npm run validate && npm test"
   }
 }

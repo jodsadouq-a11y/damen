@@ -47,7 +47,7 @@ if(area16){
 }else if(en16){
  document.title=(projects.find(p=>location.pathname==='/'+p[0]+'/')?.[1]||'Explore startups')+' | Damen'
  const foot=document.querySelector('footer')
- if(foot)foot.innerHTML='<a class="green" href="/brand/">Brand guide (AR)</a>Damen © 2026 · Sample data only. Capital and returns are not guaranteed.'
+ if(foot)foot.innerHTML='<a class="green" href="/brand/">Brand guide (AR)</a>Damen © 2026 · Sample data only. Capital and returns are not guaranteed.<span class="credit" lang="en" dir="ltr">Designed by <b>Abdulraouf Sadouq</b></span>'
 }
 function start16(){
  const hero=document.querySelector('.hero')

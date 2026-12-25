@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Generated pages match build.py
+        run: python3 build.py && git diff --exit-code -- web
       - run: npm run build
       - run: npm run validate
       - run: npm test

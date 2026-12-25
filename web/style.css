@@ -21,7 +21,7 @@ body{--g:#007662;--ink:#102e31;--line:#dfe7e3;background:#f7f9f7}
 .lang16:hover,.lang16:focus-visible{background:#e6f6f0}
 .hero .fine16{color:#cae4de;font-size:12px;margin-top:17px}
 .hero .row{flex-wrap:wrap;gap:18px}
-.hero #enter16,.actions16 a:not(.light){color:white;border-bottom:1px solid #86e7cc;padding-block:4px;font-size:14px}
+.hero #enter16,.actions16 a:not(.light):not(.outline){color:white;border-bottom:1px solid #86e7cc;padding-block:4px;font-size:14px}
 .actions16,.item16,.check16{display:flex;gap:15px;align-items:center;flex-wrap:wrap}
 .banner .actions16 .light{margin-top:0}
 .item16{justify-content:flex-start;text-align:start;color:#17534e;overflow-wrap:anywhere}
@@ -48,3 +48,4 @@ html[lang=en] .back svg{transform:scaleX(-1)}
  nav .links a{font-size:10px}
 }
 @media(max-width:400px){.tools .login{display:none}.tools .primary{font-size:11px}.hero .row{gap:10px}.brand{gap:5px}}
+.credit{display:block;margin-top:10px;font-size:13px;color:#62767c}.credit b{color:var(--g);font-weight:700}
